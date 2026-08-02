@@ -1,0 +1,35 @@
+# Python environment specific files and secrets
+.env
+*.pyc 
+graphrag_env/
+__pycache__/
+
+# Models
+/models
+*.gguf
+
+# Local Data (vector and graph databases)
+/data
+*.json
+*.gpickle
+
+# System files
+.vscode/
+.DS_Store
+
+# uv / virtualenv
+.venv/
+
+# Caches / build
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Qdrant (only if run outside Docker)
+/qdrant_storage
+
+
+CLAUDE.md
+IDEAS.md
+NEW_CONCEPTS.md
+EXPERIMENTS.md
